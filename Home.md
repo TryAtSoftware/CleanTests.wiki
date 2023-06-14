@@ -1,1 +1,5 @@
-This is a supporting documentation for the `TryAtSoftware.CleanTests` test framework.
+`TryAtSoftware.CleanTests` is a library that should simplify the process of automated testing for complex setups.
+
+# Overview
+
+- [[Troubleshooting|Troubleshooting]]
