@@ -1,0 +1,1 @@
+This is a supporting documentation for the `TryAtSoftware.CleanTests` test framework.
